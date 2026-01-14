@@ -16,7 +16,7 @@ shai is a coding agent, your pair programming buddy that lives in the terminal. 
 
 ## Installation
 
-### Latest stable release
+### Linux / macOS
 
 Install the latest release with the following command:
 
@@ -24,15 +24,29 @@ Install the latest release with the following command:
 curl -fsSL https://raw.githubusercontent.com/ovh/shai/main/install.sh | sh
 ```
 
-### Nightly version
+The `shai` binary will be installed in `$HOME/.local/bin`
 
-Install the last [``unstable``](https://github.com/ovh/shai/releases/tag/unstable) version with the following command:
+For the nightly version:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/ovh/shai/main/install.sh | SHAI_RELEASE=unstable sh
 ```
 
-The `shai` binary will be installed in `$HOME/.local/bin`
+### Windows
+
+Install the latest release with PowerShell:
+
+```powershell
+irm https://raw.githubusercontent.com/ovh/shai/main/install.ps1 | iex
+```
+
+The `shai.exe` binary will be installed in `%LOCALAPPDATA%\shai\bin`
+
+For the nightly version:
+
+```powershell
+$env:SHAI_RELEASE = "unstable"; irm https://raw.githubusercontent.com/ovh/shai/main/install.ps1 | iex
+```
 
 ## Quick Start
 
